@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-26T12:53:36.777Z",
+  "syncedAt": "2026-12-01T21:36:52.326Z",
   "source": "models.dev",
   "providers": [
     {
@@ -115,24 +115,6 @@
           "cacheWrite": 12.5
         },
         {
-          "id": "claude-sonnet-4-5-20250929",
-          "label": "Claude Sonnet 4.5",
-          "context": 200000,
-          "input": 3,
-          "output": 15,
-          "cacheRead": 0.3,
-          "cacheWrite": 3.75
-        },
-        {
-          "id": "claude-sonnet-4-5",
-          "label": "Claude Sonnet 4.5 (latest)",
-          "context": 200000,
-          "input": 3,
-          "output": 15,
-          "cacheRead": 0.3,
-          "cacheWrite": 3.75
-        },
-        {
           "id": "claude-opus-4-5-20251101",
           "label": "Claude Opus 4.5",
           "context": 200000,
@@ -178,10 +160,10 @@
           "id": "gpt-daybreak-blue-latest",
           "label": "Daybreak Blue",
           "context": 1050000,
-          "input": 4,
-          "output": 20,
-          "cacheRead": 0.4,
-          "cacheWrite": 5
+          "input": 5,
+          "output": 30,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
         },
         {
           "id": "gpt-6.2-sol-healthcare",
@@ -295,10 +277,10 @@
           "id": "gpt-5.6-sol",
           "label": "GPT-5.6 Sol",
           "context": 1050000,
-          "input": 4,
-          "output": 20,
-          "cacheRead": 0.4,
-          "cacheWrite": 5
+          "input": 5,
+          "output": 30,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
         },
         {
           "id": "gpt-5.6-luna",
@@ -313,10 +295,10 @@
           "id": "gpt-5.6",
           "label": "GPT-5.6",
           "context": 1050000,
-          "input": 4,
-          "output": 20,
-          "cacheRead": 0.4,
-          "cacheWrite": 5
+          "input": 5,
+          "output": 30,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
         },
         {
           "id": "gpt-5.5-pro",
@@ -580,18 +562,18 @@
           "id": "gemini-4-carbon",
           "label": "Gemini 4 Carbon",
           "context": 1048576,
-          "input": 2,
-          "output": 10,
-          "cacheRead": 0.1,
+          "input": 4,
+          "output": 20,
+          "cacheRead": 0.2,
           "cacheWrite": null
         },
         {
           "id": "gemini-4-argon",
           "label": "Gemini 4 Argon",
           "context": 1048576,
-          "input": 2,
-          "output": 10,
-          "cacheRead": 0.1,
+          "input": 4,
+          "output": 20,
+          "cacheRead": 0.2,
           "cacheWrite": null
         },
         {
@@ -679,9 +661,9 @@
           "id": "gemini-2.5-pro",
           "label": "Gemini 2.5 Pro",
           "context": 1048576,
-          "input": 1.25,
-          "output": 10,
-          "cacheRead": 0.125,
+          "input": 0.75,
+          "output": 3.75,
+          "cacheRead": 0.075,
           "cacheWrite": null
         },
         {
