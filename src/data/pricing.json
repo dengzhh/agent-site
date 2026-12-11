@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-01T21:36:52.326Z",
+  "syncedAt": "2026-12-11T19:52:48.787Z",
   "source": "models.dev",
   "providers": [
     {
@@ -164,6 +164,15 @@
           "output": 30,
           "cacheRead": 0.5,
           "cacheWrite": 6.25
+        },
+        {
+          "id": "gpt-6.3-astra",
+          "label": "GPT-6.3 Astra",
+          "context": 1050000,
+          "input": 8,
+          "output": 40,
+          "cacheRead": 0.4,
+          "cacheWrite": 10
         },
         {
           "id": "gpt-6.2-sol-healthcare",
