@@ -1,16 +1,16 @@
 {
-  "syncedAt": "2026-12-14T19:43:01.526Z",
+  "syncedAt": "2026-12-15T23:29:32.803Z",
   "source": "openrouter rankings + models api",
   "windowDays": 7,
-  "totalCandidates": 273,
+  "totalCandidates": 272,
   "models": [
     {
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "canonicalSlug": "deepseek/deepseek-v4.1-flash-20260910",
       "heat": {
-        "promptTokens": 94964647061791,
-        "completionTokens": 1324874117904
+        "promptTokens": 99161017605676,
+        "completionTokens": 1380163816372
       },
       "price": {
         "input": 0.05,
@@ -28,15 +28,15 @@
       "name": "Z.ai: GLM 5.3 Flash",
       "canonicalSlug": "z-ai/glm-5.3-flash-20260826",
       "heat": {
-        "promptTokens": 14413186384956,
-        "completionTokens": 311414191024
+        "promptTokens": 13956889649081,
+        "completionTokens": 303349321367
       },
       "price": {
-        "input": 0.042,
-        "output": 0.184
+        "input": 0.074,
+        "output": 0.24
       },
       "context": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 131072,
       "toolCall": true,
       "reasoning": true,
       "attachment": true,
@@ -47,8 +47,8 @@
       "name": "Anthropic: Claude Opus 5.5",
       "canonicalSlug": "anthropic/claude-opus-5.5-20260921",
       "heat": {
-        "promptTokens": 11485248579451,
-        "completionTokens": 76134155045
+        "promptTokens": 11075956228891,
+        "completionTokens": 75435507517
       },
       "price": {
         "input": 4,
@@ -62,31 +62,12 @@
       "detailUrl": "https://openrouter.ai/anthropic/claude-opus-5.5"
     },
     {
-      "id": "moonshotai/kimi-k3.1-pro",
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "canonicalSlug": "moonshotai/kimi-k3.1-pro-20261023",
-      "heat": {
-        "promptTokens": 8254589916957,
-        "completionTokens": 168489462732
-      },
-      "price": {
-        "input": 0.21,
-        "output": 8.1
-      },
-      "context": 1048576,
-      "maxOutput": 693000,
-      "toolCall": true,
-      "reasoning": true,
-      "attachment": true,
-      "detailUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
-    },
-    {
       "id": "openai/gpt-6-luna",
       "name": "OpenAI: GPT-6 Luna",
       "canonicalSlug": "openai/gpt-6-luna-20260922",
       "heat": {
-        "promptTokens": 8047460496488,
-        "completionTokens": 351747928746
+        "promptTokens": 8277392155155,
+        "completionTokens": 351287373220
       },
       "price": {
         "input": 0.1,
@@ -100,12 +81,31 @@
       "detailUrl": "https://openrouter.ai/openai/gpt-6-luna"
     },
     {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "canonicalSlug": "moonshotai/kimi-k3.1-pro-20261023",
+      "heat": {
+        "promptTokens": 8144028316239,
+        "completionTokens": 163627371494
+      },
+      "price": {
+        "input": 0.21,
+        "output": 8.1
+      },
+      "context": 1048576,
+      "maxOutput": 693000,
+      "toolCall": true,
+      "reasoning": true,
+      "attachment": true,
+      "detailUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+    },
+    {
       "id": "tencent/hy4-flash",
       "name": "Tencent: Hy4 flash",
       "canonicalSlug": "tencent/hy4-flash-20261116",
       "heat": {
-        "promptTokens": 7134892319049,
-        "completionTokens": 61362897721
+        "promptTokens": 7037150905089,
+        "completionTokens": 59763503219
       },
       "price": {
         "input": 0.07,
@@ -123,8 +123,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "canonicalSlug": "minimax/minimax-m3.1-flash-20261019",
       "heat": {
-        "promptTokens": 4152313212496,
-        "completionTokens": 80990869659
+        "promptTokens": 4064148286058,
+        "completionTokens": 80365996427
       },
       "price": {
         "input": 0.075,
@@ -138,31 +138,12 @@
       "detailUrl": "https://openrouter.ai/minimax/minimax-m3.1-flash"
     },
     {
-      "id": "amazon/ergo-1.0",
-      "name": "Amazon Ergo",
-      "canonicalSlug": "amazon/ergo-1.0-20261201",
-      "heat": {
-        "promptTokens": 3812828642649,
-        "completionTokens": 41050946741
-      },
-      "price": {
-        "input": 1,
-        "output": 3
-      },
-      "context": 1048576,
-      "maxOutput": 131072,
-      "toolCall": true,
-      "reasoning": true,
-      "attachment": false,
-      "detailUrl": "https://openrouter.ai/amazon/ergo-1.0"
-    },
-    {
       "id": "deepseek/deepseek-v4-flash",
       "name": "DeepSeek: DeepSeek V4 Flash 0423",
       "canonicalSlug": "deepseek/deepseek-v4-flash-20260423",
       "heat": {
-        "promptTokens": 3564260778061,
-        "completionTokens": 215463828975
+        "promptTokens": 3554249887349,
+        "completionTokens": 207391528109
       },
       "price": {
         "input": 0.09,
@@ -176,12 +157,31 @@
       "detailUrl": "https://openrouter.ai/deepseek/deepseek-v4-flash"
     },
     {
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "canonicalSlug": "amazon/ergo-1.0-20261201",
+      "heat": {
+        "promptTokens": 3616114198114,
+        "completionTokens": 40327948796
+      },
+      "price": {
+        "input": 1,
+        "output": 3
+      },
+      "context": 1048576,
+      "maxOutput": 131072,
+      "toolCall": true,
+      "reasoning": true,
+      "attachment": false,
+      "detailUrl": "https://openrouter.ai/amazon/ergo-1.0"
+    },
+    {
       "id": "anthropic/claude-haiku-5.5",
       "name": "Anthropic: Claude Haiku 5.5",
       "canonicalSlug": "anthropic/claude-haiku-5.5-20261007",
       "heat": {
-        "promptTokens": 3308765384035,
-        "completionTokens": 196032712379
+        "promptTokens": 3281994570540,
+        "completionTokens": 193344164231
       },
       "price": {
         "input": 0.1,
@@ -199,8 +199,8 @@
       "name": "Google: Gemini 4 Neon",
       "canonicalSlug": "google/gemini-4-neon-20261118",
       "heat": {
-        "promptTokens": 3291613550603,
-        "completionTokens": 53958945537
+        "promptTokens": 3330305542696,
+        "completionTokens": 52676643290
       },
       "price": {
         "input": 3,
@@ -218,8 +218,8 @@
       "name": "Anthropic: Claude Sonnet 5.5",
       "canonicalSlug": "anthropic/claude-sonnet-5.5-20260928",
       "heat": {
-        "promptTokens": 3223251343343,
-        "completionTokens": 50837422841
+        "promptTokens": 3273727001293,
+        "completionTokens": 52081843744
       },
       "price": {
         "input": 2,
@@ -237,8 +237,8 @@
       "name": "Meta: Muse Spark 1.3 Contributor",
       "canonicalSlug": "meta/muse-spark-1.3-contributor-20260902",
       "heat": {
-        "promptTokens": 3160776025151,
-        "completionTokens": 32054127724
+        "promptTokens": 3045009174612,
+        "completionTokens": 31776533457
       },
       "price": {
         "input": 0.1,
@@ -256,8 +256,8 @@
       "name": "OpenAI: GPT-6.2 Sol",
       "canonicalSlug": "openai/gpt-6.2-sol-20261117",
       "heat": {
-        "promptTokens": 2631964172990,
-        "completionTokens": 24350815554
+        "promptTokens": 2638758292412,
+        "completionTokens": 24749916234
       },
       "price": {
         "input": 2,
@@ -275,8 +275,8 @@
       "name": "Z.ai: GLM 5.3",
       "canonicalSlug": "z-ai/glm-5.3-20260816",
       "heat": {
-        "promptTokens": 2577110092348,
-        "completionTokens": 62594618951
+        "promptTokens": 2569714132518,
+        "completionTokens": 66070026155
       },
       "price": {
         "input": 0.0697,
@@ -290,31 +290,12 @@
       "detailUrl": "https://openrouter.ai/z-ai/glm-5.3"
     },
     {
-      "id": "z-ai/glm-5.4",
-      "name": "Z.ai: GLM 5.4",
-      "canonicalSlug": "z-ai/glm-5.4-20261202",
-      "heat": {
-        "promptTokens": 2356880647216,
-        "completionTokens": 34412504295
-      },
-      "price": {
-        "input": 1.4,
-        "output": 4.4
-      },
-      "context": 1048576,
-      "maxOutput": 943718,
-      "toolCall": true,
-      "reasoning": true,
-      "attachment": true,
-      "detailUrl": "https://openrouter.ai/z-ai/glm-5.4"
-    },
-    {
       "id": "anthropic/claude-fable-5.2",
       "name": "Anthropic: Claude Fable 5.2",
       "canonicalSlug": "anthropic/claude-fable-5.2-20261109",
       "heat": {
-        "promptTokens": 1982050035348,
-        "completionTokens": 23584265739
+        "promptTokens": 2177225429466,
+        "completionTokens": 24971169883
       },
       "price": {
         "input": 8,
@@ -328,12 +309,31 @@
       "detailUrl": "https://openrouter.ai/anthropic/claude-fable-5.2"
     },
     {
+      "id": "z-ai/glm-5.4",
+      "name": "Z.ai: GLM 5.4",
+      "canonicalSlug": "z-ai/glm-5.4-20261202",
+      "heat": {
+        "promptTokens": 2164294898662,
+        "completionTokens": 36132621390
+      },
+      "price": {
+        "input": 1.4,
+        "output": 4.4
+      },
+      "context": 1048576,
+      "maxOutput": 943718,
+      "toolCall": true,
+      "reasoning": true,
+      "attachment": true,
+      "detailUrl": "https://openrouter.ai/z-ai/glm-5.4"
+    },
+    {
       "id": "meta/muse-ember",
       "name": "Meta: Muse Ember",
       "canonicalSlug": "meta/muse-ember-20261109",
       "heat": {
-        "promptTokens": 1933903453762,
-        "completionTokens": 58182673788
+        "promptTokens": 1916457228459,
+        "completionTokens": 59054413067
       },
       "price": {
         "input": 0.1,
@@ -347,31 +347,12 @@
       "detailUrl": "https://openrouter.ai/meta/muse-ember"
     },
     {
-      "id": "openai/gpt-6.1-sol",
-      "name": "OpenAI: GPT-6.1 Sol",
-      "canonicalSlug": "openai/gpt-6.1-sol-20260929",
-      "heat": {
-        "promptTokens": 1701388096561,
-        "completionTokens": 24727316922
-      },
-      "price": {
-        "input": 2,
-        "output": 10
-      },
-      "context": 1050000,
-      "maxOutput": 128000,
-      "toolCall": true,
-      "reasoning": true,
-      "attachment": true,
-      "detailUrl": "https://openrouter.ai/openai/gpt-6.1-sol"
-    },
-    {
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "canonicalSlug": "qwen/qwen4-35b-a3b-20261203",
       "heat": {
-        "promptTokens": 1606732223767,
-        "completionTokens": 50916867420
+        "promptTokens": 1754088641984,
+        "completionTokens": 56718383402
       },
       "price": {
         "input": 0.024,
@@ -385,12 +366,31 @@
       "detailUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b"
     },
     {
+      "id": "openai/gpt-6.1-sol",
+      "name": "OpenAI: GPT-6.1 Sol",
+      "canonicalSlug": "openai/gpt-6.1-sol-20260929",
+      "heat": {
+        "promptTokens": 1771399380705,
+        "completionTokens": 25888083929
+      },
+      "price": {
+        "input": 2,
+        "output": 10
+      },
+      "context": 1050000,
+      "maxOutput": 128000,
+      "toolCall": true,
+      "reasoning": true,
+      "attachment": true,
+      "detailUrl": "https://openrouter.ai/openai/gpt-6.1-sol"
+    },
+    {
       "id": "google/gemini-3.8-flash",
       "name": "Google: Gemini 3.8 Flash",
       "canonicalSlug": "google/gemini-3.8-flash-20260902",
       "heat": {
-        "promptTokens": 1566749196047,
-        "completionTokens": 73130765649
+        "promptTokens": 1544739305092,
+        "completionTokens": 71674082903
       },
       "price": {
         "input": 0.825,
@@ -404,12 +404,31 @@
       "detailUrl": "https://openrouter.ai/google/gemini-3.8-flash"
     },
     {
+      "id": "upstage/solar-mini-4-5",
+      "name": "Upstage: Solar Mini 4.5",
+      "canonicalSlug": "upstage/solar-mini-4-5-20261125",
+      "heat": {
+        "promptTokens": 1368870376724,
+        "completionTokens": 17040139141
+      },
+      "price": {
+        "input": 0.01,
+        "output": 0.04
+      },
+      "context": 524288,
+      "maxOutput": 131072,
+      "toolCall": true,
+      "reasoning": true,
+      "attachment": false,
+      "detailUrl": "https://openrouter.ai/upstage/solar-mini-4-5"
+    },
+    {
       "id": "xiaomi/mimo-v2.6-flash",
       "name": "Xiaomi: MiMo-V2.6-Flash",
       "canonicalSlug": "xiaomi/mimo-v2.6-flash-20260921",
       "heat": {
-        "promptTokens": 1323428189139,
-        "completionTokens": 21330384441
+        "promptTokens": 1305581043892,
+        "completionTokens": 20774246318
       },
       "price": {
         "input": 0.14,
@@ -427,8 +446,8 @@
       "name": "Tencent: Hy4",
       "canonicalSlug": "tencent/hy4-20261104",
       "heat": {
-        "promptTokens": 1316707429315,
-        "completionTokens": 12590512956
+        "promptTokens": 1288481303886,
+        "completionTokens": 12067038076
       },
       "price": {
         "input": 0.417,
@@ -442,50 +461,12 @@
       "detailUrl": "https://openrouter.ai/tencent/hy4"
     },
     {
-      "id": "upstage/solar-mini-4-5",
-      "name": "Upstage: Solar Mini 4.5",
-      "canonicalSlug": "upstage/solar-mini-4-5-20261125",
-      "heat": {
-        "promptTokens": 1223258336555,
-        "completionTokens": 15466333975
-      },
-      "price": {
-        "input": 0.01,
-        "output": 0.04
-      },
-      "context": 524288,
-      "maxOutput": 131072,
-      "toolCall": true,
-      "reasoning": true,
-      "attachment": false,
-      "detailUrl": "https://openrouter.ai/upstage/solar-mini-4-5"
-    },
-    {
-      "id": "thinkingmachines/inkling-2-small",
-      "name": "Thinking Machines: Inkling 2 Small",
-      "canonicalSlug": "thinkingmachines/inkling-2-small-20261107",
-      "heat": {
-        "promptTokens": 1174881767877,
-        "completionTokens": 22129763706
-      },
-      "price": {
-        "input": 0.3,
-        "output": 1
-      },
-      "context": 1048576,
-      "maxOutput": 943718,
-      "toolCall": true,
-      "reasoning": true,
-      "attachment": true,
-      "detailUrl": "https://openrouter.ai/thinkingmachines/inkling-2-small"
-    },
-    {
       "id": "openai/gpt-6.1-terra",
       "name": "OpenAI: GPT-6.1 Terra",
       "canonicalSlug": "openai/gpt-6.1-terra-20261026",
       "heat": {
-        "promptTokens": 1152335445727,
-        "completionTokens": 13106544021
+        "promptTokens": 1252702169387,
+        "completionTokens": 14223864475
       },
       "price": {
         "input": 1,
@@ -499,16 +480,35 @@
       "detailUrl": "https://openrouter.ai/openai/gpt-6.1-terra"
     },
     {
+      "id": "thinkingmachines/inkling-2-small",
+      "name": "Thinking Machines: Inkling 2 Small",
+      "canonicalSlug": "thinkingmachines/inkling-2-small-20261107",
+      "heat": {
+        "promptTokens": 1210118699859,
+        "completionTokens": 23338971525
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1
+      },
+      "context": 1048576,
+      "maxOutput": 943718,
+      "toolCall": true,
+      "reasoning": true,
+      "attachment": true,
+      "detailUrl": "https://openrouter.ai/thinkingmachines/inkling-2-small"
+    },
+    {
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "canonicalSlug": "deepseek/deepseek-v4-pro-20260423",
       "heat": {
-        "promptTokens": 1061106041376,
-        "completionTokens": 39788037182
+        "promptTokens": 1047010593062,
+        "completionTokens": 40028406514
       },
       "price": {
-        "input": 0.762,
-        "output": 1.56
+        "input": 0.642,
+        "output": 1.57
       },
       "context": 1048576,
       "maxOutput": 393216,
@@ -518,31 +518,12 @@
       "detailUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro"
     },
     {
-      "id": "google/gemini-4-hydrogen",
-      "name": "Google: Gemini 4 Hydrogen",
-      "canonicalSlug": "google/gemini-4-hydrogen-20261112",
-      "heat": {
-        "promptTokens": 980071696173,
-        "completionTokens": 22207717777
-      },
-      "price": {
-        "input": 1.5,
-        "output": 7.5
-      },
-      "context": 1048576,
-      "maxOutput": 943718,
-      "toolCall": true,
-      "reasoning": true,
-      "attachment": true,
-      "detailUrl": "https://openrouter.ai/google/gemini-4-hydrogen"
-    },
-    {
       "id": "openai/gpt-5.6-luna",
       "name": "OpenAI: GPT-5.6 Luna",
       "canonicalSlug": "openai/gpt-5.6-luna-20260709",
       "heat": {
-        "promptTokens": 925813460217,
-        "completionTokens": 28200179993
+        "promptTokens": 942644451288,
+        "completionTokens": 27669903847
       },
       "price": {
         "input": 0.2,
@@ -556,12 +537,31 @@
       "detailUrl": "https://openrouter.ai/openai/gpt-5.6-luna"
     },
     {
+      "id": "google/gemini-4-hydrogen",
+      "name": "Google: Gemini 4 Hydrogen",
+      "canonicalSlug": "google/gemini-4-hydrogen-20261112",
+      "heat": {
+        "promptTokens": 920239177349,
+        "completionTokens": 22471795716
+      },
+      "price": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "context": 1048576,
+      "maxOutput": 943718,
+      "toolCall": true,
+      "reasoning": true,
+      "attachment": true,
+      "detailUrl": "https://openrouter.ai/google/gemini-4-hydrogen"
+    },
+    {
       "id": "xiaomi/mimo-v2.6-pro",
       "name": "Xiaomi: MiMo-V2.6-Pro",
       "canonicalSlug": "xiaomi/mimo-v2.6-pro-20260921",
       "heat": {
-        "promptTokens": 814871894764,
-        "completionTokens": 13776016062
+        "promptTokens": 818374007601,
+        "completionTokens": 13454995998
       },
       "price": {
         "input": 0.435,
