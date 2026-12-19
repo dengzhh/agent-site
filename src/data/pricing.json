@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T18:35:52.054Z",
+  "syncedAt": "2026-12-19T09:27:48.248Z",
   "source": "models.dev",
   "providers": [
     {
@@ -502,6 +502,15 @@
           "input": 2,
           "output": 12,
           "cacheRead": 0.2,
+          "cacheWrite": null
+        },
+        {
+          "id": "gemini-helium",
+          "label": "Gemini Helium",
+          "context": 1048576,
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.075,
           "cacheWrite": null
         },
         {
