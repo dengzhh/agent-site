@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-21T10:55:29.741Z",
+  "syncedAt": "2026-12-22T10:31:25.730Z",
   "source": "models.dev + openrouter/api/v1/models",
   "totalFree": 78,
   "providers": [
@@ -13,22 +13,6 @@
       "note": "Free (:free) models are rate-limited: 20 requests/min, plus 50 requests/day normally or 1000/day once you have bought ≥10 credits. The per-minute figure is a published tier default — the API does not report it per account.",
       "anthropicApi": "https://openrouter.ai/api",
       "models": [
-        {
-          "id": "z-ai/glm-5.3:free",
-          "name": "GLM 5.3 (free)",
-          "context": 1048576,
-          "maxOutput": 131072,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": false,
-          "openWeights": true,
-          "lastUpdated": "2026-08-14",
-          "agents": [
-            "cc",
-            "pi"
-          ],
-          "detailUrl": "https://openrouter.ai/z-ai/glm-5.3:free"
-        },
         {
           "id": "prime-intellect/intellect-4:free",
           "name": "INTELLECT-4 (free)",
@@ -44,6 +28,22 @@
             "pi"
           ],
           "detailUrl": "https://openrouter.ai/prime-intellect/intellect-4:free"
+        },
+        {
+          "id": "z-ai/glm-5.3:free",
+          "name": "GLM 5.3 (free)",
+          "context": 1048576,
+          "maxOutput": 131072,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": false,
+          "openWeights": true,
+          "lastUpdated": "2026-08-14",
+          "agents": [
+            "cc",
+            "pi"
+          ],
+          "detailUrl": "https://openrouter.ai/z-ai/glm-5.3:free"
         },
         {
           "id": "scaledown/toolcall:free",
@@ -110,20 +110,20 @@
           "detailUrl": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free"
         },
         {
-          "id": "google/gemma-4-31b-it:free",
-          "name": "Gemma 4 31B (free)",
+          "id": "recursive/flint-v1.1:free",
+          "name": "Flint 1.1 (free)",
           "context": 262144,
-          "maxOutput": 32768,
+          "maxOutput": 235929,
           "toolCall": true,
           "reasoning": true,
-          "attachment": true,
+          "attachment": false,
           "openWeights": true,
-          "lastUpdated": "2026-04-02",
+          "lastUpdated": "2026-12-02",
           "agents": [
             "cc",
             "pi"
           ],
-          "detailUrl": "https://openrouter.ai/google/gemma-4-31b-it:free"
+          "detailUrl": "https://openrouter.ai/recursive/flint-v1.1:free"
         },
         {
           "id": "google/gemma-4-26b-a4b-it:free",
@@ -142,20 +142,20 @@
           "detailUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free"
         },
         {
-          "id": "recursive/flint-v1.1:free",
-          "name": "Flint 1.1 (free)",
+          "id": "google/gemma-4-31b-it:free",
+          "name": "Gemma 4 31B (free)",
           "context": 262144,
-          "maxOutput": 235929,
+          "maxOutput": 32768,
           "toolCall": true,
           "reasoning": true,
-          "attachment": false,
+          "attachment": true,
           "openWeights": true,
-          "lastUpdated": "2026-12-02",
+          "lastUpdated": "2026-04-02",
           "agents": [
             "cc",
             "pi"
           ],
-          "detailUrl": "https://openrouter.ai/recursive/flint-v1.1:free"
+          "detailUrl": "https://openrouter.ai/google/gemma-4-31b-it:free"
         },
         {
           "id": "liquid/lfm-3-1.7b:free",
@@ -219,15 +219,15 @@
       "modelsUrl": "https://build.nvidia.com/models",
       "models": [
         {
-          "id": "thinkingmachines/inkling-2-mini",
-          "name": "Inkling 2 Mini",
+          "id": "moonshotai/kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
           "context": 1048576,
           "maxOutput": 65536,
           "toolCall": true,
           "reasoning": true,
-          "attachment": false,
+          "attachment": true,
           "openWeights": true,
-          "lastUpdated": "2026-11-20",
+          "lastUpdated": "2026-10-23",
           "agents": [
             "pi"
           ]
@@ -247,15 +247,15 @@
           ]
         },
         {
-          "id": "moonshotai/kimi-k3.1-pro",
-          "name": "Kimi K3.1 Pro",
+          "id": "thinkingmachines/inkling-2-mini",
+          "name": "Inkling 2 Mini",
           "context": 1048576,
           "maxOutput": 65536,
           "toolCall": true,
           "reasoning": true,
-          "attachment": true,
+          "attachment": false,
           "openWeights": true,
-          "lastUpdated": "2026-10-23",
+          "lastUpdated": "2026-11-20",
           "agents": [
             "pi"
           ]
@@ -270,20 +270,6 @@
           "attachment": true,
           "openWeights": true,
           "lastUpdated": "2026-09-20",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "qwen/qwen4-35b-a3b",
-          "name": "Qwen4 35B-A3B",
-          "context": 1048576,
-          "maxOutput": 1048576,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": true,
-          "lastUpdated": "2026-12-04",
           "agents": [
             "pi"
           ]
@@ -317,15 +303,15 @@
           ]
         },
         {
-          "id": "z-ai/glm-5.3-flash",
-          "name": "GLM-5.3-Flash",
-          "context": 1000000,
-          "maxOutput": 131072,
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "context": 1048576,
+          "maxOutput": 1048576,
           "toolCall": true,
           "reasoning": true,
           "attachment": true,
           "openWeights": true,
-          "lastUpdated": "2026-08-26",
+          "lastUpdated": "2026-12-04",
           "agents": [
             "pi"
           ]
@@ -345,15 +331,15 @@
           ]
         },
         {
-          "id": "poolside/laguna-xs-2.1",
-          "name": "Laguna XS 2.1",
-          "context": 262144,
-          "maxOutput": 16384,
+          "id": "z-ai/glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "context": 1000000,
+          "maxOutput": 131072,
           "toolCall": true,
           "reasoning": true,
-          "attachment": false,
+          "attachment": true,
           "openWeights": true,
-          "lastUpdated": "2026-07-02",
+          "lastUpdated": "2026-08-26",
           "agents": [
             "pi"
           ]
@@ -368,6 +354,20 @@
           "attachment": true,
           "openWeights": true,
           "lastUpdated": "2026-10-19",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "poolside/laguna-xs-2.1",
+          "name": "Laguna XS 2.1",
+          "context": 262144,
+          "maxOutput": 16384,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": false,
+          "openWeights": true,
+          "lastUpdated": "2026-07-02",
           "agents": [
             "pi"
           ]
@@ -449,7 +449,7 @@
           "maxOutput": 0,
           "toolCall": false,
           "reasoning": false,
-          "attachment": true,
+          "attachment": false,
           "openWeights": true,
           "lastUpdated": "2026-01-15",
           "agents": [
@@ -457,57 +457,15 @@
           ]
         },
         {
-          "id": "qwen/qwen-image",
-          "name": "Qwen Image",
-          "context": 0,
-          "maxOutput": 0,
-          "toolCall": false,
-          "reasoning": false,
-          "attachment": false,
-          "openWeights": false,
-          "lastUpdated": "2025-08-07",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "qwen/qwen-image-edit",
-          "name": "Qwen Image Edit",
-          "context": 0,
-          "maxOutput": 0,
-          "toolCall": false,
-          "reasoning": false,
-          "attachment": true,
-          "openWeights": false,
-          "lastUpdated": "2025-08-19",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "nvidia/active-speaker-detection",
-          "name": "Active Speaker Detection",
+          "id": "nvidia/magpie-tts-zeroshot",
+          "name": "magpie-tts-zeroshot",
           "context": 0,
           "maxOutput": 4096,
           "toolCall": false,
           "reasoning": false,
           "attachment": true,
           "openWeights": true,
-          "lastUpdated": "2026-04-16",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "nvidia/synthetic-video-detector",
-          "name": "synthetic-video-detector",
-          "context": 0,
-          "maxOutput": 4096,
-          "toolCall": false,
-          "reasoning": false,
-          "attachment": true,
-          "openWeights": true,
-          "lastUpdated": "2026-04-16",
+          "lastUpdated": "2025-06-12",
           "agents": [
             "pi"
           ]
@@ -527,15 +485,57 @@
           ]
         },
         {
-          "id": "nvidia/magpie-tts-zeroshot",
-          "name": "magpie-tts-zeroshot",
+          "id": "nvidia/synthetic-video-detector",
+          "name": "synthetic-video-detector",
           "context": 0,
           "maxOutput": 4096,
           "toolCall": false,
           "reasoning": false,
           "attachment": true,
           "openWeights": true,
-          "lastUpdated": "2025-06-12",
+          "lastUpdated": "2026-04-16",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "nvidia/active-speaker-detection",
+          "name": "Active Speaker Detection",
+          "context": 0,
+          "maxOutput": 4096,
+          "toolCall": false,
+          "reasoning": false,
+          "attachment": true,
+          "openWeights": true,
+          "lastUpdated": "2026-04-16",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "qwen/qwen-image-edit",
+          "name": "Qwen Image Edit",
+          "context": 0,
+          "maxOutput": 0,
+          "toolCall": false,
+          "reasoning": false,
+          "attachment": true,
+          "openWeights": false,
+          "lastUpdated": "2025-08-19",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "qwen/qwen-image",
+          "name": "Qwen Image",
+          "context": 0,
+          "maxOutput": 0,
+          "toolCall": false,
+          "reasoning": false,
+          "attachment": false,
+          "openWeights": false,
+          "lastUpdated": "2025-08-07",
           "agents": [
             "pi"
           ]
@@ -594,20 +594,6 @@
           ]
         },
         {
-          "id": "glm-4.6v-flash",
-          "name": "GLM-4.6V-Flash",
-          "context": 131072,
-          "maxOutput": 32768,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": true,
-          "lastUpdated": "2025-12-08",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
           "id": "glm-4.5-flash",
           "name": "GLM-4.5-Flash",
           "context": 131072,
@@ -617,6 +603,20 @@
           "attachment": false,
           "openWeights": false,
           "lastUpdated": "2025-07-28",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "glm-4.6v-flash",
+          "name": "GLM-4.6V-Flash",
+          "context": 131072,
+          "maxOutput": 32768,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": true,
+          "openWeights": true,
+          "lastUpdated": "2025-12-08",
           "agents": [
             "pi"
           ]
@@ -662,104 +662,6 @@
           ]
         },
         {
-          "id": "deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash",
-          "context": 1000000,
-          "maxOutput": 384000,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": true,
-          "lastUpdated": "2026-09-10",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "deepseek-v4.1-flash-1017",
-          "name": "DeepSeek V4.1 Flash 1017",
-          "context": 1000000,
-          "maxOutput": 384000,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": true,
-          "lastUpdated": "2026-10-17",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "qwen4-max",
-          "name": "Qwen4 Max",
-          "context": 1000000,
-          "maxOutput": 262144,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": false,
-          "lastUpdated": "2026-11-16",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "deepseek-v4-pro-0813",
-          "name": "DeepSeek V4 Pro 0813",
-          "context": 1000000,
-          "maxOutput": 384000,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": false,
-          "openWeights": true,
-          "lastUpdated": "2026-08-22",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "qwen3.6-flash",
-          "name": "Qwen3.6 Flash",
-          "context": 1000000,
-          "maxOutput": 65536,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": false,
-          "lastUpdated": "2026-04-27",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "qwen3.7-max",
-          "name": "Qwen3.7 Max",
-          "context": 1000000,
-          "maxOutput": 131072,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": false,
-          "openWeights": false,
-          "lastUpdated": "2026-05-21",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "glm-5.3",
-          "name": "GLM-5.3",
-          "context": 1000000,
-          "maxOutput": 131072,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": false,
-          "openWeights": true,
-          "lastUpdated": "2026-08-14",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
           "id": "deepseek-v4-pro",
           "name": "DeepSeek V4 Pro",
           "context": 1000000,
@@ -769,90 +671,6 @@
           "attachment": false,
           "openWeights": true,
           "lastUpdated": "2026-04-24",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "deepseek-v4.1-flash-1214",
-          "name": "DeepSeek V4.1 Flash 1214",
-          "context": 1000000,
-          "maxOutput": 384000,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": true,
-          "lastUpdated": "2026-12-14",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "qwen3.7-plus",
-          "name": "Qwen3.7 Plus",
-          "context": 1000000,
-          "maxOutput": 65536,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": false,
-          "lastUpdated": "2026-06-02",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "qwen3.8-flash",
-          "name": "Qwen3.8 Flash",
-          "context": 1000000,
-          "maxOutput": 131072,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": false,
-          "lastUpdated": "2026-08-26",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "deepseek-v4-flash-0731",
-          "name": "DeepSeek V4 Flash 0731",
-          "context": 1000000,
-          "maxOutput": 384000,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": false,
-          "openWeights": true,
-          "lastUpdated": "2026-07-31",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "qwen3.8-max",
-          "name": "Qwen3.8 Max",
-          "context": 1000000,
-          "maxOutput": 131072,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": false,
-          "lastUpdated": "2026-08-03",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "qwen3.6-plus",
-          "name": "Qwen3.6 Plus",
-          "context": 1000000,
-          "maxOutput": 65536,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": false,
-          "lastUpdated": "2026-04-02",
           "agents": [
             "pi"
           ]
@@ -872,6 +690,188 @@
           ]
         },
         {
+          "id": "qwen3.7-plus",
+          "name": "Qwen3.7 Plus",
+          "context": 1000000,
+          "maxOutput": 65536,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": true,
+          "openWeights": false,
+          "lastUpdated": "2026-06-02",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "glm-5.3",
+          "name": "GLM-5.3",
+          "context": 1000000,
+          "maxOutput": 131072,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": false,
+          "openWeights": true,
+          "lastUpdated": "2026-08-14",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "deepseek-v4-flash-0731",
+          "name": "DeepSeek V4 Flash 0731",
+          "context": 1000000,
+          "maxOutput": 384000,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": false,
+          "openWeights": true,
+          "lastUpdated": "2026-07-31",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "qwen4-max",
+          "name": "Qwen4 Max",
+          "context": 1000000,
+          "maxOutput": 262144,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": true,
+          "openWeights": false,
+          "lastUpdated": "2026-11-16",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "qwen3.6-flash",
+          "name": "Qwen3.6 Flash",
+          "context": 1000000,
+          "maxOutput": 65536,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": true,
+          "openWeights": false,
+          "lastUpdated": "2026-04-27",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "context": 1000000,
+          "maxOutput": 384000,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": true,
+          "openWeights": true,
+          "lastUpdated": "2026-09-10",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "qwen3.6-plus",
+          "name": "Qwen3.6 Plus",
+          "context": 1000000,
+          "maxOutput": 65536,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": true,
+          "openWeights": false,
+          "lastUpdated": "2026-04-02",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "deepseek-v4-pro-0813",
+          "name": "DeepSeek V4 Pro 0813",
+          "context": 1000000,
+          "maxOutput": 384000,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": false,
+          "openWeights": true,
+          "lastUpdated": "2026-08-22",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "deepseek-v4.1-flash-1017",
+          "name": "DeepSeek V4.1 Flash 1017",
+          "context": 1000000,
+          "maxOutput": 384000,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": true,
+          "openWeights": true,
+          "lastUpdated": "2026-10-17",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "qwen3.7-max",
+          "name": "Qwen3.7 Max",
+          "context": 1000000,
+          "maxOutput": 131072,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": false,
+          "openWeights": false,
+          "lastUpdated": "2026-05-21",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "context": 1000000,
+          "maxOutput": 384000,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": true,
+          "openWeights": true,
+          "lastUpdated": "2026-12-14",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "qwen3.8-max",
+          "name": "Qwen3.8 Max",
+          "context": 1000000,
+          "maxOutput": 131072,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": true,
+          "openWeights": false,
+          "lastUpdated": "2026-08-03",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "qwen3.8-flash",
+          "name": "Qwen3.8 Flash",
+          "context": 1000000,
+          "maxOutput": 131072,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": true,
+          "openWeights": false,
+          "lastUpdated": "2026-08-26",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
           "id": "kimi-k2.5",
           "name": "Kimi K2.5",
           "context": 262144,
@@ -881,20 +881,6 @@
           "attachment": true,
           "openWeights": true,
           "lastUpdated": "2026-01-27",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
-          "id": "kimi-k2.7-code",
-          "name": "Kimi K2.7 Code",
-          "context": 262144,
-          "maxOutput": 16384,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": true,
-          "lastUpdated": "2026-06-12",
           "agents": [
             "pi"
           ]
@@ -914,15 +900,15 @@
           ]
         },
         {
-          "id": "glm-5",
-          "name": "GLM-5",
-          "context": 202752,
+          "id": "kimi-k2.7-code",
+          "name": "Kimi K2.7 Code",
+          "context": 262144,
           "maxOutput": 16384,
           "toolCall": true,
           "reasoning": true,
-          "attachment": false,
-          "openWeights": false,
-          "lastUpdated": "2026-02-12",
+          "attachment": true,
+          "openWeights": true,
+          "lastUpdated": "2026-06-12",
           "agents": [
             "pi"
           ]
@@ -937,6 +923,20 @@
           "attachment": false,
           "openWeights": true,
           "lastUpdated": "2026-04-07",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "glm-5",
+          "name": "GLM-5",
+          "context": 202752,
+          "maxOutput": 16384,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": false,
+          "openWeights": false,
+          "lastUpdated": "2026-02-12",
           "agents": [
             "pi"
           ]
@@ -984,6 +984,20 @@
           ]
         },
         {
+          "id": "wan2.7-image",
+          "name": "Wan2.7 Image",
+          "context": 8192,
+          "maxOutput": 0,
+          "toolCall": false,
+          "reasoning": false,
+          "attachment": true,
+          "openWeights": false,
+          "lastUpdated": "2026-05-29",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
           "id": "wan2.7-image-pro",
           "name": "Wan2.7 Image Pro",
           "context": 8192,
@@ -998,15 +1012,15 @@
           ]
         },
         {
-          "id": "wan2.7-image",
-          "name": "Wan2.7 Image",
-          "context": 8192,
+          "id": "happyhorse-1.1-r2v",
+          "name": "HappyHorse 1.1 Reference-to-Video",
+          "context": 0,
           "maxOutput": 0,
           "toolCall": false,
           "reasoning": false,
           "attachment": true,
           "openWeights": false,
-          "lastUpdated": "2026-05-29",
+          "lastUpdated": "2026-07-17",
           "agents": [
             "pi"
           ]
@@ -1038,20 +1052,6 @@
           "agents": [
             "pi"
           ]
-        },
-        {
-          "id": "happyhorse-1.1-r2v",
-          "name": "HappyHorse 1.1 Reference-to-Video",
-          "context": 0,
-          "maxOutput": 0,
-          "toolCall": false,
-          "reasoning": false,
-          "attachment": true,
-          "openWeights": false,
-          "lastUpdated": "2026-07-17",
-          "agents": [
-            "pi"
-          ]
         }
       ]
     },
@@ -1065,20 +1065,6 @@
       "note": "Free models on the Zen endpoint — requires a (free) OpenCode API key; get one at opencode.ai.",
       "anthropicApi": null,
       "models": [
-        {
-          "id": "muse-spark-1.3-contributor-free",
-          "name": "Muse Spark 1.3 Free",
-          "context": 1048576,
-          "maxOutput": 131072,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": true,
-          "openWeights": false,
-          "lastUpdated": "2026-09-02",
-          "agents": [
-            "pi"
-          ]
-        },
         {
           "id": "space-bunny-free",
           "name": "Space Bunny Free",
@@ -1108,15 +1094,15 @@
           ]
         },
         {
-          "id": "nemotron-3-ultra-free",
-          "name": "Nemotron 3 Ultra Free",
-          "context": 1000000,
-          "maxOutput": 128000,
+          "id": "muse-spark-1.3-contributor-free",
+          "name": "Muse Spark 1.3 Free",
+          "context": 1048576,
+          "maxOutput": 131072,
           "toolCall": true,
           "reasoning": true,
-          "attachment": false,
-          "openWeights": true,
-          "lastUpdated": "2026-06-04",
+          "attachment": true,
+          "openWeights": false,
+          "lastUpdated": "2026-09-02",
           "agents": [
             "pi"
           ]
@@ -1136,6 +1122,20 @@
           ]
         },
         {
+          "id": "nemotron-3-ultra-free",
+          "name": "Nemotron 3 Ultra Free",
+          "context": 1000000,
+          "maxOutput": 128000,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": false,
+          "openWeights": true,
+          "lastUpdated": "2026-06-04",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
           "id": "nemotron-3.5-lightning-free",
           "name": "Nemotron 3.5 Lightning Free",
           "context": 262144,
@@ -1150,20 +1150,6 @@
           ]
         },
         {
-          "id": "ling-3.1-flash-free",
-          "name": "Ling 3.1 Flash Free",
-          "context": 262144,
-          "maxOutput": 32768,
-          "toolCall": true,
-          "reasoning": true,
-          "attachment": false,
-          "openWeights": true,
-          "lastUpdated": "2026-09-29",
-          "agents": [
-            "pi"
-          ]
-        },
-        {
           "id": "ling-3.0-flash-fin-free",
           "name": "Ling 3.0 Flash Fin Free",
           "context": 262144,
@@ -1173,6 +1159,20 @@
           "attachment": false,
           "openWeights": true,
           "lastUpdated": "2026-09-03",
+          "agents": [
+            "pi"
+          ]
+        },
+        {
+          "id": "ling-3.1-flash-free",
+          "name": "Ling 3.1 Flash Free",
+          "context": 262144,
+          "maxOutput": 32768,
+          "toolCall": true,
+          "reasoning": true,
+          "attachment": false,
+          "openWeights": true,
+          "lastUpdated": "2026-09-29",
           "agents": [
             "pi"
           ]
